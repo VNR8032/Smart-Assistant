@@ -43,6 +43,3 @@ This repository contains the code for an offline voice assistant implemented wit
 ![assistant](https://github.com/chinmaykrishnroy/OffflineVoiceAssistant/assets/65699140/ef2e8e42-b01f-4f37-a508-2b4481b59f9d)
 
 
-## License
-
-This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
